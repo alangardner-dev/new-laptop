@@ -1,1 +1,13 @@
+--formula bat
+--formula gh
+--formula git
+--formula jless
+--formula jq
+--formula mole
+--formula neovim
 --formula node
+--formula qsv
+--formula sqlite
+--formula tree-sitter-cli
+--formula typescript
+--formula yt-dlp

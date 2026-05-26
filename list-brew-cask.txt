@@ -1,9 +1,6 @@
---cask copyclip
---cask docker
 --cask firefox
 --cask google-chrome
 --cask hazel
 --cask imageoptim
 --cask mongodb-compass
 --cask slack
---cask visual-studio-code

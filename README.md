@@ -5,7 +5,6 @@ Documentation and scripts to quickly set up a new MacBook Laptop per my preferen
 ## TOC
 
 - [Application Installs](#application-installs)
-
   - [Install Homebrew](#install-homebrew)
 
   - [Install Raycast to replace MacOs Spotlight](#install-raycast-to-replace-macos-spotlight)
@@ -13,7 +12,6 @@ Documentation and scripts to quickly set up a new MacBook Laptop per my preferen
   - [Install Apps via Brew](#install-apps-via-brew)
 
 - [Manual Installs](#manual-installs)
-
   - [Application Websites](#application-websites)
   - [Mac App Store Installs](#mac-app-store-installs)
 
@@ -69,16 +67,21 @@ brew install raycast
 - Store:
   - Search Emoji and symbols
 
-
 ## Install Apps via Brew
 
 See my list of [casks](list-brew-cask.txt) and [formula](list-brew-formula.txt).
 
 Run this command to install a list of apps.
 
-```
+```Bash
 xargs brew install < ./list-brew-casks.txt
 xargs brew install < ./list-brew-formula.txt
+```
+
+## XCode
+
+```Bash
+xargs xcode-select --install
 ```
 
 ## Manual Installs
@@ -98,7 +101,6 @@ Download and install from [Mac App Store](https://apps.apple.com/us/genre/mac/id
 - Drafts ([website](https://getdrafts.com/), [store](https://apps.apple.com/us/app/drafts/id1236254471))
 - Due ([website](https://www.dueapp.com/), [store](https://apps.apple.com/us/app/due-reminders-timers/id390017969))
 - Vinegar Extension ([store](https://apps.apple.com/us/app/vinegar-tube-cleaner/id1591303229))
-- Hidden Bar ([Github](https://github.com/dwarvesf/hidden), [store](https://itunes.apple.com/app/hidden-bar/id1452453066))
 
 ## System Preferences and Settings
 
@@ -175,6 +177,7 @@ UI changes:
 [Hazel](https://www.noodlesoft.com/hazel.php) is "Automated Organization for Your Mac."
 
 Preferences:
+
 - Enable App Sweep
 - Enable delete files in trash that are greater than 1 week old
 
@@ -192,8 +195,6 @@ Import `./hazelrules`
 - See my settings in [VS Code Settings](settings-vscode.md).
 
 ### Warp
-
-
 
 If you ran the [Install Apps via Brew](#install-apps-via-brew), Warp has already been installed.
 
@@ -249,6 +250,7 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/too
 - Set DDG as default search engine
 
 ## SSH Keys
+
 Create SSH keys for multiple repos:
 
 1. Edit `./scripts/setup-github-ssh.sh` to set values for `PERSONAL_EMAIL`, `WORK_EMAIL`, `PERSONAL_USERNAME`, and `WORK_USERNAME`
@@ -261,8 +263,8 @@ Create SSH keys for multiple repos:
 ```
 pbcopy < ~/.ssh/id_ed25519.pub
 ```
-`open https://github.com/settings/keys`
 
+`open https://github.com/settings/keys`
 
 ## Todo
 
