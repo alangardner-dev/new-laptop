@@ -4,3 +4,5 @@
 --cask imageoptim
 --cask mongodb-compass
 --cask slack
+--cask mattt/tap/iMCP
+--cask anomalyco/tap/hex
